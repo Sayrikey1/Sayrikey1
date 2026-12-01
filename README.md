@@ -1,11 +1,11 @@
-<a href="https://sayrikey.vercel.app"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Kamal%20Seriki&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Senior%20AI%20Engineer%20%7C%20Backend%20Architect%20%7C%20Multimodal%20Agent%20Developer&descSize=18&descAlignY=55&descColor=fff" width="100%" alt="Kamal Seriki — Senior AI Engineer & Backend Architect"/></a>
+<a href="https://sayrikey.vercel.app"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Kamal%20Seriki&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Senior%20AI%20Engineer%20%7C%20AI%20Agents%2C%20Automation%20%26%20Backend&descSize=18&descAlignY=55&descColor=fff" width="100%" alt="Kamal Seriki — Senior AI Engineer | AI Agents, Automation & Backend"/></a>
 
 <h1 align="center">Hello 👋, I'm Kamal Seriki ☺</h1>
 
 <p align="center"><b>I build the intelligent systems behind fintech, healthcare and creator platforms.</b></p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=5BCDEC&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=45&lines=Senior+AI+%26+Backend+Engineer;AI+Multimodal+Agent+Developer;Building+Intelligent+Systems;AI+Product+Engineer;LLM+%26+RAG+Specialist;Terraform+%26+Cloud+Infrastructure+Architect" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=5BCDEC&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=45&lines=Senior+AI+%26+Backend+Engineer;AI+Agent+%26+MCP+Developer;Agentic+RAG+%26+LLM+Engineer;n8n+%26+Workflow+Automation;Building+Intelligent+Systems;Terraform+%26+Cloud+Infrastructure+Architect" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -17,11 +17,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Sayrikey1&label=Profile%20views&color=0e75b6&style=flat" alt="Sayrikey" /> </p>
 
-- 🧠 **Senior AI Engineer & Backend Architect** with 5+ years across 6 companies, from CTO at an early-stage AI startup to fraud-detection infrastructure in fintech
+- 🧠 **Senior AI Engineer (AI Agents, Automation & Backend)** with 6+ years across 6 companies, from CTO at an early-stage AI startup to anti-money-laundering infrastructure in fintech
 
-- 🔭 I'm currently building **AI-powered applications with LLMs, RAG systems, and generative models**
+- 🔭 I'm currently building **AI agents that take real actions**: tool calling, MCP servers, agentic RAG and human-in-the-loop approval, on WhatsApp, Telegram and the web
 
-- 🤖 Building **Multimodal AI Agents** that see, hear, reason, and act across modalities
+- 🤖 Automating workflows with **n8n**, from finding leads on social media to approval-gated email outreach
 
 - 🌱 Deep diving into **MLOps, Vector Databases, and Advanced NLP architectures**
 
@@ -29,7 +29,7 @@
 
 - 🎯 Open to **senior AI & backend roles**: see my [portfolio](https://sayrikey.vercel.app) or grab my [résumé](https://sayrikey.vercel.app/Kamaldeen-Seriki-Resume.pdf)
 
-- 💬 Ask me about **Generative AI, LLM fine-tuning, RAG implementations, Multimodal AI Agents, Terraform IaC & Full Stack Development**
+- 💬 Ask me about **AI Agents & MCP, Agentic RAG, n8n Automation, LLM fine-tuning, Multimodal AI, Terraform IaC & Full Stack Development**
 
 - 📫 How to reach me **[kamalseriki49@gmail.com](mailto:kamalseriki49@gmail.com)**
 
@@ -58,6 +58,7 @@ Name | Badges
 --- | ---
 **Languages**  |  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" /> <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 **Backend & APIs** | <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" /> <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" /> <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" /> <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" />
+**AI Agents & Automation** | <img src="https://img.shields.io/badge/MCP_Servers-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /> <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /> <img src="https://img.shields.io/badge/Apify-1C1C1C?style=for-the-badge&logo=apify&logoColor=white" />
 **AI/ML Specialization** | <img src="https://img.shields.io/badge/Generative_AI-FF6F00?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Multimodal_Agents-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/LLMs-43B02A?style=for-the-badge&logo=databricks&logoColor=white" /> <img src="https://img.shields.io/badge/RAG_Systems-FF9E0F?style=for-the-badge" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
 **Web3 & Blockchain** | <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" /> <img src="https://img.shields.io/badge/Foundry-1C1C1C?style=for-the-badge" /> <img src="https://img.shields.io/badge/Chainlink-375BD2?style=for-the-badge&logo=chainlink&logoColor=white" /> <img src="https://img.shields.io/badge/ERC--20_%26_ERC--721-627EEA?style=for-the-badge" />
 **Frontend** | <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
@@ -78,7 +79,7 @@ Name | Badges
 
 Company | Role | What I built
 --- | --- | ---
-**Izifin Technologies** | Mid-Senior Backend Developer | *IziSentinel* fraud detection using unsupervised ML and real-time anomaly analysis, plus high-throughput C#/.NET Core APIs
+**Izifin Technologies** | Mid-Senior Backend Developer | *IziSentinel* anti-money-laundering (AML) system using unsupervised ML (98% F1-score), plus high-throughput C#/.NET Core APIs
 **Qoryx** | Lead AI & Backend Engineer | *SmartMatch* recommender pairing clinicians with open shifts, and *ForecastPro*, which flags staffing gaps up to 72 hours ahead
 **Pusheat** | Lead AI & Backend Engineer | Video-feed ranking for a "TikTok-for-food" marketplace, plus a real-time loyalty and wallet backend
 **Spacial Nova** <sub>(acquired by Terrahaptix)</sub> | ML Engineer (Lead) | Lightweight computer-vision models for plant recognition and object detection on UAV edge hardware
@@ -92,6 +93,9 @@ Company | Role | What I built
 
 Project | What it does | Stack
 --- | --- | ---
+[**AI Travel-Booking Agent**](https://sayrikey.vercel.app/projects/ai-travel-booking-agent) <sub>(client work)</sub> | Agentic-RAG agent that books flights and buses over WhatsApp and Telegram, calling booking and payment APIs through MCP servers and handing hard cases to a human; live in Nigeria and Kenya | Python · MCP · WhatsApp Cloud API · Telegram
+[**Social Lead Hunter**](https://sayrikey.vercel.app/projects/social-lead-hunter) | n8n agent that finds buyers on X, LinkedIn and Facebook, scores intent with Claude and runs approval-gated email outreach that stops when a lead replies | n8n · Claude · Apify · Apollo
+[**Fleet Copilot**](https://github.com/Sayrikey1/fleet-copilot) · [case study](https://sayrikey.vercel.app/projects/fleet-copilot) | LangGraph agent for IT admins: grounded fleet-health answers with device citations, and actions that run only after human approval | LangGraph · Claude · Python · SQLite
 [**Code & Clause**](https://github.com/Sayrikey1/Code-and-Clause) · [case study](https://sayrikey.vercel.app/projects/code-and-clause) | RAG assistant for Nigerian tech-law and NITDA policy questions, with PDF ingestion, voice input and cited answers | FastAPI · Streamlit · sentence-transformers · Gemini
 [**Chat With Docs**](https://github.com/Sayrikey1/chat-with-docs-credit-chek) · [case study](https://sayrikey.vercel.app/projects/chat-with-docs) | Credit-assessment chatbot grounded in API documentation, with JWT auth and a vector store | FastAPI · PostgreSQL · Pinecone · Groq Llama-3.3-70B
 [**Multimodal OCR**](https://github.com/Sayrikey1/OCR-app) | CPU-only document OCR running a multimodal model locally, so no GPU and no data egress | MiniCPM-o 2.6 · llama.cpp · FastAPI
