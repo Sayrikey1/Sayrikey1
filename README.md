@@ -142,9 +142,9 @@ Three co-authored, peer-reviewed papers (2025) applying neural and ensemble meth
 
 ## 💬 Quote of the Day
 <!--QUOTE:START-->
-> *"In politics, stupidity is not a handicap."*
+> *"Preach not to others what they should eat, but eat as becomes you and be silent."*
 > 
-> — **Napoleon Bonaparte**
+> — **Abu Bakr As-Siddiq (RA)**
 <!--QUOTE:END-->
 
 <a href="https://sayrikey.vercel.app"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/></a>
