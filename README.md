@@ -1,4 +1,4 @@
-<a href="https://sayrikey.vercel.app"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Kamal%20Seriki&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Senior%20AI%20Engineer%20%7C%20AI%20Agents%2C%20Automation%20%26%20Backend&descSize=18&descAlignY=55&descColor=fff" width="100%" alt="Kamal Seriki — Senior AI Engineer | AI Agents, Automation & Backend"/></a>
+<a href="https://sayrikey.vercel.app"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Kamal%20Seriki&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Senior%20AI%2FML%20Engineer%20%7C%20LLMs%2C%20Agents%2C%20RAG%20%26%20MLOps&descSize=18&descAlignY=55&descColor=fff" width="100%" alt="Kamal Seriki — Senior AI/ML Engineer | LLMs, Agents, RAG & MLOps"/></a>
 
 <h1 align="center">Hello 👋, I'm Kamal Seriki ☺</h1>
 
@@ -17,13 +17,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Sayrikey1&label=Profile%20views&color=0e75b6&style=flat" alt="Sayrikey" /> </p>
 
-- 🧠 **Senior AI Engineer (AI Agents, Automation & Backend)** with 6+ years across 6 companies, from CTO at an early-stage AI startup to anti-money-laundering infrastructure in fintech
+- 🧠 **Senior AI/ML Engineer (LLMs, Agents, RAG & MLOps)** with 6+ years across 6 companies, from CTO at an early-stage AI startup to anti-money-laundering ML in fintech
 
 - 🔭 I'm currently building **AI agents that take real actions**: tool calling, MCP servers, agentic RAG and human-in-the-loop approval, on WhatsApp, Telegram and the web
 
 - 🤖 Automating workflows with **n8n**, from finding leads on social media to approval-gated email outreach
 
-- 🌱 Deep diving into **MLOps, Vector Databases, and Advanced NLP architectures**
+- 🧪 Training and fine-tuning **LLMs**, evaluating models properly, and shipping them with **MLOps** on AWS, Azure and GCP
 
 - 📄 Co-author of **3 peer-reviewed papers** applying machine learning to energy and industrial systems
 
@@ -45,8 +45,7 @@
   <a href="mailto:kamalseriki49@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/2349064882112"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="https://medium.com/@kamalseriki49"><img src="https://img.shields.io/badge/medium-fff?style=for-the-badge&logo=medium&logoColor=black" alt="Medium" /></a>
-  <a href="https://zindi.africa/users/Sayrikey1"><img src="https://img.shields.io/badge/zindi-fff?style=for-the-badge&logo=zindi&logoColor=blue" alt="Zindi" /></a>
-  <a href="https://www.kaggle.com/kamalseriki"><img src="https://img.shields.io/badge/kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://zindi.world/users/Sayrikey1"><img src="https://img.shields.io/badge/zindi-fff?style=for-the-badge&logo=zindi&logoColor=blue" alt="Zindi" /></a>
   <a href="https://x.com/Sayrikey"><img src="https://img.shields.io/badge/@Sayrikey-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
@@ -79,7 +78,7 @@ Name | Badges
 
 Company | Role | What I built
 --- | --- | ---
-**Izifin Technologies** | Mid-Senior Backend Developer | *IziSentinel* anti-money-laundering (AML) system using unsupervised ML (98% F1-score), plus high-throughput C#/.NET Core APIs
+**Izifin Technologies** | Mid-Senior Backend Developer | *IziSentinel* anti-money-laundering (AML) anomaly-detection system (98% F1-score), plus high-throughput C#/.NET Core APIs
 **Qoryx** | Lead AI & Backend Engineer | *SmartMatch* recommender pairing clinicians with open shifts, and *ForecastPro*, which flags staffing gaps up to 72 hours ahead
 **Pusheat** | Lead AI & Backend Engineer | Video-feed ranking for a "TikTok-for-food" marketplace, plus a real-time loyalty and wallet backend
 **Spacial Nova** <sub>(acquired by Terrahaptix)</sub> | ML Engineer (Lead) | Lightweight computer-vision models for plant recognition and object detection on UAV edge hardware
@@ -123,7 +122,7 @@ Three co-authored, peer-reviewed papers (2025) applying neural and ensemble meth
 - Active Member & Contributor at **Google Developer Student Club**
 - 🏆 3rd Place, **AI4D Yoruba Machine Translation Challenge** on Zindi
 - 🎓 DeepLearning.AI **Deep Learning** and **Natural Language Processing** Specializations
-- Active in AI/ML competitions on Zindi & Kaggle
+- 🏅 **7 Zindi medals** (2 gold, 2 silver, 3 bronze) across 47 challenges; best global rank #210
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%"/>
 
