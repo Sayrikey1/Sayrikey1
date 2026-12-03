@@ -142,9 +142,9 @@ Three co-authored, peer-reviewed papers (2025) applying neural and ensemble meth
 
 ## 💬 Quote of the Day
 <!--QUOTE:START-->
-> *"Preach not to others what they should eat, but eat as becomes you and be silent."*
+> *"Fortune, which has a great deal of power in other matters but especially in war, can bring about great changes in a situation through very slight forces."*
 > 
-> — **Abu Bakr As-Siddiq (RA)**
+> — **Julius Caesar**
 <!--QUOTE:END-->
 
 <a href="https://sayrikey.vercel.app"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/></a>
