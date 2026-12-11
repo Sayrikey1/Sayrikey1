@@ -141,7 +141,7 @@ Three co-authored, peer-reviewed papers (2025) applying neural and ensemble meth
 
 ## 💬 Quote of the Day
 <!--QUOTE:START-->
-> *"Fortune, which has a great deal of power in other matters but especially in war, can bring about great changes in a situation through very slight forces."*
+> *"I love the name of honor, more than I fear death."*
 > 
 > — **Julius Caesar**
 <!--QUOTE:END-->
