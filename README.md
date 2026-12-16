@@ -141,9 +141,9 @@ Three co-authored, peer-reviewed papers (2025) applying neural and ensemble meth
 
 ## 💬 Quote of the Day
 <!--QUOTE:START-->
-> *"Do not let your difficulties fill you with anxiety; after all, it is only in the darkest nights that stars shine more brightly."*
+> *"Kindness is a mark of faith, and whoever has not kindness has not faith."*
 > 
-> — **Ali ibn Abi Talib (RA)**
+> — **Prophet Muhammad (PBUH)**
 <!--QUOTE:END-->
 
 <a href="https://sayrikey.vercel.app"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/></a>
