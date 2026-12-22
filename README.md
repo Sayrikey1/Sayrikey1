@@ -141,7 +141,7 @@ Three co-authored, peer-reviewed papers (2025) applying neural and ensemble meth
 
 ## 💬 Quote of the Day
 <!--QUOTE:START-->
-> *"No one is so brave that he is not disturbed by something unexpected."*
+> *"Experience is the teacher of all things."*
 > 
 > — **Julius Caesar**
 <!--QUOTE:END-->
