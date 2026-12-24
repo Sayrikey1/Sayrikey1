@@ -141,9 +141,9 @@ Three co-authored, peer-reviewed papers (2025) applying neural and ensemble meth
 
 ## 💬 Quote of the Day
 <!--QUOTE:START-->
-> *"Knowledge is only achieved through learning and patience is only achieved through trying to be patient."*
+> *"If an ignorant person is attracted by the things of the world, that is bad. But if a learned person is attracted by the things of the world, that is worse."*
 > 
-> — **Ali ibn Abi Talib (RA)**
+> — **Abu Bakr As-Siddiq (RA)**
 <!--QUOTE:END-->
 
 <a href="https://sayrikey.vercel.app"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/></a>
