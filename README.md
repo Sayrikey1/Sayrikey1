@@ -141,7 +141,7 @@ Three co-authored, peer-reviewed papers (2025) applying neural and ensemble meth
 
 ## 💬 Quote of the Day
 <!--QUOTE:START-->
-> *"A person's true wealth is the good he or she does in the world."*
+> *"None of you truly believes until he loves for his brother what he loves for himself."*
 > 
 > — **Prophet Muhammad (PBUH)**
 <!--QUOTE:END-->
